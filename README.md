@@ -1,8 +1,8 @@
-# WorldGen
+# Worldsmith
 
 Exploring how AI can generate worlds you can step into: real spacetime, imagined lands and higher dimensions.
 
-<a href="https://yukyin.github.io/worldgen/"><img src="assets/enter.svg" alt="Enter" width="170"></a>
+<a href="https://yukyin.github.io/worldsmith/"><img src="assets/enter.svg" alt="Enter" width="170"></a>
 
 ## Spacetime Edge
 

@@ -6,7 +6,7 @@
 <link rel="icon" type="image/svg+xml" href="assets/moai.svg">
 <link rel="icon" type="image/png" sizes="32x32" href="assets/moai-32.png">
 <link rel="apple-touch-icon" href="assets/moai-180.png">
-<title>WorldGen</title>
+<title>Worldsmith</title>
 <style>
   :root { --bg:#0b1d3f; --fg:#f4f2ee; --mute:#b3b6cc; --line:#24242c; }
   * { box-sizing:border-box; margin:0; padding:0; }
@@ -91,7 +91,7 @@
 <canvas id="net"></canvas>
 <div id="tip"></div>
 <header>
-  <div class="titlerow"><h1>WorldGen</h1><div class="avatars"><a href="https://yukyin.github.io/" title="Yuyan (Yolanda) Chen" aria-label="Personal homepage"><img src="assets/me.jpg" alt="Yuyan (Yolanda) Chen"></a><a href="https://modelslive.org/" title="ModelsLive" aria-label="ModelsLive" class="logo-a"><img src="assets/modelslive.png" alt="ModelsLive" class="logo"></a></div></div>
+  <div class="titlerow"><h1>Worldsmith</h1><div class="avatars"><a href="https://yukyin.github.io/" title="Yuyan (Yolanda) Chen" aria-label="Personal homepage"><img src="assets/me.jpg" alt="Yuyan (Yolanda) Chen"></a><a href="https://modelslive.org/" title="ModelsLive" aria-label="ModelsLive" class="logo-a"><img src="assets/modelslive.png" alt="ModelsLive" class="logo"></a></div></div>
 </header>
 
 <section id="spacetime" style="--c:#7f8cff">
@@ -200,7 +200,7 @@
     ['1/2', 'Riemann\'s critical line'],
     ['137', 'Inverse fine-structure constant'],
     ['65537', 'Largest known Fermat prime'],
-    ['2147483647', 'Mersenne prime, max 32-bit integer'],
+    ['2147483647', 'Mersenne prime, max signed 32-bit int'],
     ['01001000 01001001', 'HI in binary']
   ];
   let W, H, items = [], dots = [], beams = [], hover = null, mx = -1, my = -1;
@@ -321,7 +321,7 @@ document.querySelectorAll('.rail').forEach(rail => {
   const say = (html, who = 'bot') => { const d = document.createElement('div'); d.className = 'msg m-' + who; d.innerHTML = html; log.appendChild(d); log.scrollTop = log.scrollHeight; return d; };
   const opts = () => '<div class="bot-opts" style="margin-top:6px">' + W.map((w, i) => `<button type="button" data-i="${i}">${esc(w[0])}</button>`).join('') + '</div>';
   const CONTACT = '<div class="bot-opts" style="margin-top:6px"><a href="https://yukyin.github.io/">Contact the author</a></div>';
-  const greet = () => { log.innerHTML = ''; say('Hi there! I\'m Atlas, your WorldGen guide. Which world would you like to visit?' + opts()); };
+  const greet = () => { log.innerHTML = ''; say('Hi there! I\'m Atlas, your Worldsmith guide. Which world would you like to visit?' + opts()); };
   const show = i => { const w = W[i];
     const el = say(`<b>${esc(w[0])}</b><br>${esc(w[2])}<div class="bot-opts" style="margin-top:6px"><a class="go" href="${w[1]}">Open</a><button type="button" data-more="1">Other worlds</button></div>`);
     log.scrollTop = el.offsetTop - 8; };
