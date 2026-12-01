@@ -41,8 +41,8 @@
   a.card { min-width:0; display:block; color:inherit; text-decoration:none; border-radius:12px; overflow:hidden; background:rgba(22,28,62,0.62); border:1px solid rgba(140,160,255,0.16); backdrop-filter:blur(6px); -webkit-backdrop-filter:blur(6px); transition:transform .25s ease, border-color .25s ease; }
   a.card:hover { transform:translateY(-4px); border-color:var(--c); }
   .cover { aspect-ratio:16/10; overflow:hidden; }
-  .cover img { width:100%; height:100%; object-fit:cover; display:block; transition:transform .6s ease; }
-  a.card:hover .cover img { transform:scale(1.04); }
+  .cover img, .cover video { width:100%; height:100%; object-fit:cover; display:block; transition:transform .6s ease; }
+  a.card:hover .cover img, a.card:hover .cover video { transform:scale(1.04); }
   .meta { padding:12px 16px 14px; }
   .meta h3 { font-size:16px; font-weight:650; }
   .meta p { margin-top:5px; font-size:13.5px; line-height:1.45; color:#e2e5f5; }
@@ -53,6 +53,11 @@
     .rail { overflow:visible; }
     .track { grid-template-columns:1fr; gap:16px; }
     a.card { width:100%; }
+    .cover { aspect-ratio:16/9; }
+    .meta { padding:14px 18px 17px; }
+    .meta h3 { font-size:21px; }
+    .meta p { margin-top:6px; font-size:16.5px; line-height:1.45; }
+    .head h2 { font-size:22px; }
   }
   .bot { position:fixed; right:22px; bottom:22px; z-index:30; display:flex; flex-direction:column; align-items:flex-end; gap:10px; }
   .bot-btn { width:52px; height:52px; border:none; padding:0; background:none; cursor:pointer; animation:bob 3.2s ease-in-out infinite; filter:drop-shadow(0 3px 8px rgba(0,0,0,0.3)); }
@@ -91,15 +96,15 @@
   <div class="head"><span class="dot"></span><h2>Spacetime Edge</h2></div>
   <div class="rail"><div class="track">
     <a class="card" href="https://yukyin.github.io/spacetime-edge/">
-      <div class="cover"><img src="assets/black-hole.jpg" alt="Black Hole"></div>
+      <div class="cover"><video autoplay muted loop playsinline preload="auto" poster="assets/black-hole.jpg" aria-label="Black Hole"><source src="assets/video/black-hole.mp4" type="video/mp4"></video></div>
       <div class="meta"><h3>Black Hole</h3><p>See what falling in looks like.</p></div>
     </a>
     <a class="card" href="https://yukyin.github.io/spacetime-edge/wormhole.html">
-      <div class="cover"><img src="assets/wormhole.jpg" alt="Wormhole"></div>
+      <div class="cover"><video autoplay muted loop playsinline preload="auto" poster="assets/wormhole.jpg" aria-label="Wormhole"><source src="assets/video/wormhole.mp4" type="video/mp4"></video></div>
       <div class="meta"><h3>Wormhole</h3><p>Go to another universe and back.</p></div>
     </a>
     <a class="card" href="https://yukyin.github.io/spacetime-edge/sun.html">
-      <div class="cover"><img src="assets/sun.jpg" alt="The Sun"></div>
+      <div class="cover"><video autoplay muted loop playsinline preload="auto" poster="assets/sun.jpg" aria-label="The Sun"><source src="assets/video/sun.mp4" type="video/mp4"></video></div>
       <div class="meta"><h3>The Sun</h3><p>Fly close and dive inside.</p></div>
     </a>
   </div></div>
@@ -109,15 +114,15 @@
   <div class="head"><span class="dot"></span><h2>Arcadia</h2></div>
   <div class="rail"><div class="track">
     <a class="card" href="https://yukyin.github.io/sun-king/">
-      <div class="cover"><img src="assets/sun-king.jpg" alt="The Sun King"></div>
+      <div class="cover"><video autoplay muted loop playsinline preload="auto" poster="assets/sun-king.jpg" aria-label="The Sun King"><source src="assets/video/sun-king.mp4" type="video/mp4"></video></div>
       <div class="meta"><h3>The Sun King</h3><p>Find a kingdom in his eye.</p></div>
     </a>
     <a class="card" href="https://yukyin.github.io/3d-runner/">
-      <div class="cover"><img src="assets/3d-runner.jpg" alt="3D Runner"></div>
+      <div class="cover"><video autoplay muted loop playsinline preload="auto" poster="assets/3d-runner.jpg" aria-label="3D Runner"><source src="assets/video/3d-runner.mp4" type="video/mp4"></video></div>
       <div class="meta"><h3>3D Runner</h3><p>Dodge deadlines and grab money.</p></div>
     </a>
     <a class="card" href="https://yukyin.github.io/bankrupt-simulator/">
-      <div class="cover"><img src="assets/bankrupt-simulator.jpg" alt="Bankrupt Simulator"></div>
+      <div class="cover"><video autoplay muted loop playsinline preload="auto" poster="assets/bankrupt-simulator.jpg" aria-label="Bankrupt Simulator"><source src="assets/video/bankrupt-simulator.mp4" type="video/mp4"></video></div>
       <div class="meta"><h3>Bankrupt Simulator</h3><p>See how long your startup lasts.</p></div>
     </a>
   </div></div>
@@ -127,7 +132,7 @@
   <div class="head"><span class="dot"></span><h2>Higher-Dimensional Visitors</h2></div>
   <div class="rail"><div class="track">
     <a class="card" href="https://yukyin.github.io/4d-visitors/">
-      <div class="cover"><img src="assets/4d-cat.jpg" alt="The 4D Cat"></div>
+      <div class="cover"><video autoplay muted loop playsinline preload="auto" poster="assets/4d-cat.jpg" aria-label="The 4D Cat"><source src="assets/video/4d-cat.mp4" type="video/mp4"></video></div>
       <div class="meta"><h3>The 4D Cat</h3><p>A 4D cat in our world.</p></div>
     </a>
   </div></div>
